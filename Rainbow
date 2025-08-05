@@ -1,0 +1,16 @@
+import time
+from colorama import Fore, Style, init
+
+init(autoreset=True)
+
+colors = [
+    Fore.RED, Fore.YELLOW, Fore.GREEN,
+    Fore.CYAN, Fore.BLUE, Fore.MAGENTA
+]
+
+text = "🌈 Rainbow vibes! 🌈"
+
+while True:
+    for color in colors:
+        print(color + text, end='\r', flush=True)
+        time.sleep(0.3)
